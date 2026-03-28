@@ -3,7 +3,7 @@ import { open } from 'sqlite';
 
 export async function openDB() {
   return open({
-    filename: './historial.db', // base de datos local
+    filename: './historial.db',
     driver: sqlite3.Database
   });
 }

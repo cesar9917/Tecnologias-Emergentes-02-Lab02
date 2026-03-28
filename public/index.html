@@ -65,5 +65,14 @@
       }
     }
   </script>
+  <button onclick="verHistorial()">Ver Historial</button>
+<pre id="historial"></pre>
+
+<script>
+async function verHistorial() {
+  const h = await fetch('/api/historial').then(r => r.json());
+  document.getElementById('historial').textContent = JSON.stringify(h, null, 2);
+}
+</script>
 </body>
 </html>
